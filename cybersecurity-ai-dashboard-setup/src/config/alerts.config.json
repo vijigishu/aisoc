@@ -1,0 +1,48 @@
+[
+  {
+    "alert_id": "07e00f18-e6a0-4274-8fc4-20dee37bfe65",
+    "alert_type": "Brute Force Attempt",
+    "severity": "High",
+    "timestamp": "2017-06-07T09:15:00Z",
+    "source_ip": "172.16.0.1",
+    "destination_ip": "192.168.10.50",
+    "description": "Detected 335 events classified as Brute Force Attempt.",
+    "event_count": 335,
+    "event_ids": [
+      "888430ce-7cb7-4034-83bb-cfd9be2add7d",
+      "324cc8ae-88bf-46e3-846d-a9f28c3fcf12",
+      "66c7af14-3b2c-40e3-9e0e-9f875399f6fe"
+    ],
+    "first_seen": "2017-06-07T09:15:00Z",
+    "last_seen": "2017-06-07T09:29:00Z",
+    "unique_destinations": 1,
+    "unique_ports": 0,
+    "top_destination_ip": "192.168.10.50",
+    "top_ports": [],
+    "window_minutes": 15
+  }
+,
+  {
+    "alert_id": "07e00f18-e6a0-4274-8fc4-20dee37bfe65",
+    "alert_type": "Brute Force Attempt",
+    "severity": "Medium",
+    "timestamp": "2017-06-07T09:15:00Z",
+    "source_ip": "172.16.0.1",
+    "destination_ip": "192.168.10.50",
+    "description": "Detected 335 events classified as Brute Force Attempt.",
+    "event_count": 335,
+    "event_ids": [
+      "888430ce-7cb7-4034-83bb-cfd9be2add7d",
+      "324cc8ae-88bf-46e3-846d-a9f28c3fcf12",
+      "66c7af14-3b2c-40e3-9e0e-9f875399f6fe"
+    ],
+    "first_seen": "2017-06-07T09:15:00Z",
+    "last_seen": "2017-06-07T09:29:00Z",
+    "unique_destinations": 1,
+    "unique_ports": 0,
+    "top_destination_ip": "192.168.10.50",
+    "top_ports": [],
+    "window_minutes": 15
+  }
+]
+

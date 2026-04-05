@@ -1,0 +1,22 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Environment and local secrets
+.env
+*.env
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.cache/
+llm-env/
+
+# Local indexes and generated artifacts
+.rag_index/
+
+# Large local model artifacts
+*.gguf
+
+# Nested repository metadata
+cybersecurity-ai-dashboard-setup/.git/
